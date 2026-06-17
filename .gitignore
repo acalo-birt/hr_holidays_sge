@@ -1,0 +1,57 @@
+# === Odoo core & modules ===
+*.odoo
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.swp
+
+# === Databases & Dumps ===
+*.sql
+*.sql.gz
+*.dump
+
+# === IDEs & Editors ===
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# === OS generated files ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === Python environment & libraries ===
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+manifest.cfg
+
+# === NodeJS & Assets (if using custom web tools) ===
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# === Log files & runtime ===
+*.log
+odoo.conf
